@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "titulo": "God of War",
+    "genero": "Ação",
+    "descricao": "",
+    "nota_geral": 0.0
+  },
+  {
+    "id": 2,
+    "titulo": "Portal 2",
+    "genero": "Puzzle",
+    "descricao": "",
+    "nota_geral": 10.0
+  }
+]

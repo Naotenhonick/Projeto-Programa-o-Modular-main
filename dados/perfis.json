@@ -1,0 +1,51 @@
+[
+  {
+    "id": 1,
+    "ID_perfil": 1,
+    "nome_usuario": "x1",
+    "nome": "x1",
+    "descricao": "",
+    "avatar": "",
+    "seguidores": [],
+    "seguindo": [],
+    "jogando": 0,
+    "jogados": 0,
+    "platinados": 0,
+    "favoritos": [],
+    "biblioteca": []
+  },
+  {
+    "id": 2,
+    "ID_perfil": 2,
+    "nome_usuario": "carlinhos",
+    "nome": "carlinhos",
+    "descricao": "",
+    "avatar": "",
+    "seguidores": [
+      3
+    ],
+    "seguindo": [],
+    "jogando": 0,
+    "jogados": 0,
+    "platinados": 0,
+    "favoritos": [],
+    "biblioteca": []
+  },
+  {
+    "id": 3,
+    "ID_perfil": 3,
+    "nome_usuario": "flavio",
+    "nome": "flavio",
+    "descricao": "",
+    "avatar": "",
+    "seguidores": [],
+    "seguindo": [
+      2
+    ],
+    "jogando": 0,
+    "jogados": 0,
+    "platinados": 0,
+    "favoritos": [],
+    "biblioteca": []
+  }
+]
